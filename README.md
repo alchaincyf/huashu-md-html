@@ -28,6 +28,8 @@ npx skills add alchaincyf/huashu-md-html
 
 </div>
 
+> 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/huashu-md-html/?utm_source=github&utm_medium=readme&utm_campaign=huashu-md-html) ｜ [English Guide →](https://www.huasheng.ai/en/skills/huashu-md-html/?utm_source=github&utm_medium=readme&utm_campaign=huashu-md-html)
+
 ---
 
 ## Demo
