@@ -238,7 +238,7 @@ Pandoc 会保留这段HTML原样，CSS 会自动美化。
 如果你的需求是：
 
 - **演示文稿**（slides）→ 用 `huashu-slides` skill，不是这个
-- **PDF**（不是 HTML）→ 用 `huashu-md-to-pdf` 或 `huashu-book-pdf`
+- **PDF**（不是 HTML）→ 用本 skill 的能力5（`scripts/md_to_pdf.py`，4 模板）或 `huashu-book-pdf`
 - **微信公众号富文本**（不是HTML）→ 用 `huashu-publish` 流程（editor.huasheng.ai）
 - **完全自定义视觉**（一次性艺术品）→ 用 `huashu-design`，从设计哲学开始
 

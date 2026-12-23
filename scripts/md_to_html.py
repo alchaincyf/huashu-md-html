@@ -21,6 +21,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+from urllib.parse import unquote
 
 
 SKILL_ROOT = Path(__file__).resolve().parent.parent
@@ -198,7 +199,7 @@ def inline_images_in_html(html: str, base_dir: Path) -> str:
         prefix, src = match.group(1), match.group(2)
         if src.startswith(("http://", "https://", "data:")):
             return match.group(0)
-        candidate = (base_dir / src).resolve()
+        candidate = (base_dir / unquote(src)).resolve()
         if not candidate.exists():
             return match.group(0)
         mime, _ = mimetypes.guess_type(candidate)
